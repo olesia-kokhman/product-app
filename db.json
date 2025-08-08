@@ -1,0 +1,28 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "Test",
+      "count": 5,
+      "imageUrl": "",
+      "weight": "200",
+      "size": {
+        "width": 100,
+        "height": 100
+      },
+      "comments": []
+    },
+    {
+      "id": 1754677977966,
+      "name": "аар",
+      "imageUrl": "впу",
+      "count": 1,
+      "weight": "100",
+      "size": {
+        "width": 100,
+        "height": 100
+      },
+      "comments": []
+    }
+  ]
+}
